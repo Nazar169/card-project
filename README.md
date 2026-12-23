@@ -1,6 +1,6 @@
 # Card Project
 
-Моя перша картка на HTML і CSS.
+Моя перша інтерактивна картка на HTML, CSS та JavaScript.
 
 ## Демо
 
@@ -10,4 +10,10 @@
 
 - HTML
 - CSS (Flexbox, box-sizing)
+- JavaScript
 - Git і GitHub Pages
+
+## Що вміє картка 
+
+- Оновлення заголовка картки при натисканні кнопки
+- Адаптивне центрування та базова розкладка через Flexbox
