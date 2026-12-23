@@ -5,5 +5,10 @@ let count = 0;
 
 button.addEventListener('click', function () {
     count = count + 1;
-    title.textContent = 'Кількість кліків: ' + count;
+
+    if (count >= 10) {
+        title.textContent = 'Ого! Кліків уже: ' + count;
+    } else {
+        title.textContent = 'Кількість кліків: ' + count;
+    }
 });
